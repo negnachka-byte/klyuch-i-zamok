@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ключ и замок — Новороссийск | Вскрытие замков 24/7</title>
+  <style>
+    :root {
+      --primary: #d32f2f;
+      --dark: #2b2b2b;
+      --light: #f8f9fa;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, sans-serif; color: var(--dark); background: var(--light); line-height: 1.5; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 16px; }
+
+    header {
+      background: #fff;
+      padding: 16px 0;
+      border-bottom: 1px solid #ddd;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .header-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+    .logo { font-size: 24px; font-weight: bold; color: var(--primary); }
+    .city { color: #555; font-size: 14px; margin-left: 12px; }
+    .phones { display: flex; flex-direction: column; gap: 6px; align-items: flex-end; }
+    .hot-btn {
+      background: var(--primary);
+      color: #fff;
+      padding: 8px 16px;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 15px;
+      transition: background 0.2s;
+      display: inline-block;
+    }
+    .hot-btn:hover { background: #b71c1c; }
+    .hot-btn.secondary { background: #2b2b2b; }
+    .hot-btn.secondary:hover { background: #111; }
+
+    main { padding: 40px 0; }
+    h1 { font-size: 30px; margin-bottom: 12px; }
+    h2 { font-size: 24px; margin-bottom: 16px; }
+    p.lead { color: #555; max-width: 700px; margin-bottom: 8px; }
+
+    .notice {
+      background: #fff3e0;
+      border-left: 4px solid #ef6c00;
+      padding: 14px 16px;
+      border-radius: 6px;
+      margin: 20px 0;
+      font-weight: 500;
+    }
+
+    .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; margin: 32px 0; }
+    .card { background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.06); }
+    .card h3 { margin-bottom: 8px; color: var(--primary); }
+
+    table.price-list { width: 100%; border-collapse: collapse; background: #fff; margin: 32px 0; }
+    table.price-list th, table.price-list td { padding: 12px 16px; text-align: left; border-bottom: 1px solid #eee; }
+    table.price-list th { background: #fafafa; }
+    .price { font-weight: 600; color: var(--primary); white-space: nowrap; }
+
+    form.contact-form { max-width: 500px; background: #fff; padding: 30px; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+    form.contact-form label { display: block; margin-top: 16px; font-weight: 500; }
+    form.contact-form input { width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 6px; margin-top: 6px; }
+    form.contact-form button {
+      margin-top: 20px;
+      width: 100%;
+      padding: 14px;
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    footer { background: #222; color: #ccc; padding: 30px 0; text-align: center; }
+    footer a { color: #fff; font-weight: bold; text-decoration: none; }
+
+    .float-btn {
+      position: fixed;
+      bottom: 24px; right: 24px;
+      background: var(--primary); color: #fff;
+      width: 60px; height: 60px;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      text-decoration: none; font-size: 24px; z-index: 200;
+    }
+    @media (max-width: 640px) {
+      .header-inner { flex-direction: column; align-items: center; }
+      .phones { align-items: center; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <div>
+        <span class="logo">Ключ и замок</span>
+        <span class="city">Новороссийск</span>
+      </div>
+      <div class="phones">
+        <a href="tel:+79181622498" class="hot-btn">📞 8 (918) 162-24-98</a>
+        <a href="tel:+79184452022" class="hot-btn secondary">📞 8 (918) 445-20-22</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Аварийное вскрытие замков в Новороссийске</h1>
+    <p class="lead">Работаем круглосуточно. Выезд мастера за 30 минут. Гарантия на работы.</p>
+
+    <div class="hotline">
+      <a href="tel:+79181622498" class="hot-btn" style="font-size:18px; padding:14px 28px;">Вызвать мастера — 8 (918) 162-24-98</a>
+      &nbsp;
+      <a href="tel:+79184452022" class="hot-btn secondary" style="font-size:18px; padding:14px 28px;">Второй номер — 8 (918) 445-20-22</a>
+    </div>
+
+    <div class="notice">
+      ⚠️ <strong>Важно:</strong> при вскрытии квартиры необходимо предъявить документ, подтверждающий право собственности (или регистрацию). При вскрытии автомобиля — СТС на машину. Без документов вскрытие не выполняем.
+    </div>
+
+    <section>
+      <h2>Наши услуги</h2>
+      <div class="services-grid">
+        <div class="card">
+          <h3>🏠 Вскрытие квартир</h3>
+          <p>Аварийное вскрытие дверей без повреждений. При выезде — документы на квартиру.</p>
+        </div>
+        <div class="card">
+          <h3>🚗 Вскрытие авто</h3>
+          <p>Открытие автомобиля, если ключи остались внутри. Нужен СТС.</p>
+        </div>
+        <div class="card">
+          <h3>🏚️ Вскрытие гаражей</h3>
+          <p>Вскрытие гаражей и ангаров, замена заклинивших замков.</p>
+        </div>
+        <div class="card">
+          <h3>🔧 Замена личинки и замков</h3>
+          <p>Замена личинки, установка новых замков любой сложности.</p>
+        </div>
+        <div class="card">
+          <h3>🗄️ Вскрытие сейфов</h3>
+          <p>Аккуратное вскрытие сейфов с сохранением механизма.</p>
+        </div>
+        <div class="card">
+          <h3>🔑 Дубликаты ключей</h3>
+          <p>Изготовление дубликатов для дверей и авто.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Прейскурант цен (от)</h2>
+      <table class="price-list">
+        <thead>
+          <tr>
+            <th>Услуга</th>
+            <th>Цена</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Вскрытие квартиры</td><td class="price">от 3000 ₽</td></tr>
+          <tr><td>Вскрытие автомобиля</td><td class="price">от 3000 ₽</td></tr>
+          <tr><td>Вскрытие гаража</td><td class="price">от 3500 ₽</td></tr>
+          <tr><td>Замена личинки</td><td class="price">от 2000 ₽</td></tr>
+          <tr><td>Замена замка</td><td class="price">от 3000 ₽</td></tr>
+          <tr><td>Вскрытие сейфа</td><td class="price">от 4000 ₽</td></tr>
+          <tr><td>Изготовление дубликата ключа</td><td class="price">от 500 ₽</td></tr>
+        </tbody>
+      </table>
+      <p style="font-size:13px; color:#777;">Итоговая цена зависит от сложности замка и времени суток. Ночной тариф уточняйте по телефону. Выезд по Новороссийску — бесплатно.</p>
+    </section>
+
+    <section>
+      <h2>Оставьте заявку — перезвоним за пару минут</h2>
+      <form class="contact-form" onsubmit="event.preventDefault(); alert('Спасибо! Мы перезвоним вам по номеру из формы.');">
+        <label for="name">Ваше имя</label>
+        <input type="text" id="name" name="name" placeholder="Иван" required>
+
+        <label for="phone">Телефон</label>
+        <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" required>
+
+        <button type="submit">Отправить заявку</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>«Ключ и замок», Новороссийск. Круглосуточно.</p>
+      <p style="margin:8px 0;">
+        <a href="tel:+79181622498">+7 (918) 162-24-98</a> &nbsp;•&nbsp;
+        <a href="tel:+79184452022">+7 (918) 445-20-22</a>
+      </p>
+      <p style="margin-top:10px; font-size:12px;">Вскрытие производится только при предъявлении документов на имущество (СТС для авто, документы на квартиру). Цены не являются публичной офертой.</p>
+    </div>
+  </footer>
+
+  <!-- Плавающая кнопка вызова -->
+  <a href="tel:+79181622498" class="float-btn">📞</a>
+</body>
+</html>
